@@ -1,0 +1,43 @@
+# Compiled class files
+*/target/
+*.class
+
+# Log files
+*.log
+logs/
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Application specific
+application-local.properties
+application-dev.properties
+*.deploy.*
+
+# Build output
+*/target/
+*/out/
