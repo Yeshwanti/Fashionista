@@ -12,6 +12,9 @@ public interface OutfitRepository extends JpaRepository<Outfit, Long> {
     // Find all outfits for a specific user
     List<Outfit> findByUserId(Long userId);
 
+    // COUNT method for analytics
+    long countByUserId(Long userId);  // ← ADD THIS
+
     // Find outfits by user and occasion
     List<Outfit> findByUserIdAndOccasion(Long userId, String occasion);
 }
