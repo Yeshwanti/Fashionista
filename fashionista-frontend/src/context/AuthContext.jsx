@@ -1,6 +1,5 @@
 import { createContext, useState, useContext, useEffect } from 'react';
-import { login as loginApi, register as registerApi } from '../services/api';
-
+import { login as loginApi, register as registerApi } from "../services/api";
 const AuthContext = createContext();
 
 export const useAuth = () => useContext(AuthContext);
